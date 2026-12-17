@@ -63,18 +63,35 @@
 </head>
 <body>
 
-<!-- 1. UNDERSTANDING -->
+<!-- 1. COVER -->
 <section class="page">
   <div class="label">CodeWarriors India 2026 · Round 1: The Plan · Team Night Owls</div>
   <h1>BriefReady</h1>
-  <p class="lead">Paste a client's request. Get back a draft brief that separates what the client actually said from what is vague or missing, with the client's own words quoted for every confirmed point, and a short list of questions to send back.</p>
+  <p class="lead">Paste a client's request. See in seconds what the client actually decided, what is vague and what is missing, with their own words quoted for every confirmed point, a readiness score, and the questions to send back.</p>
 
   <div class="cover-band">
     <p class="quote">"Build a modern website quickly."</p>
-    <p class="small">Five words, and none of them settles how many pages, what the site must do, who writes the content, or what "quickly" means. If a tool fills those gaps with guesses, the client and the builder walk away expecting different things.</p>
+    <p class="small"><b>An example of the moment we design for:</b> it is 11 PM and a freelance web developer in Pune gets this message on WhatsApp from a new client who wants a price by morning. It names the deliverable and nothing else: not the pages, the features, who writes the content, or what "quickly" means. If she guesses, she quotes for a site the client never asked for.</p>
   </div>
 
-  <h3>Our understanding of the problem</h3>
+  <h3>BriefReady's answer, on one screen</h3>
+  <p><b>Brief readiness: <span class="alert">1 of 10</span> decisions settled.</b> One thing is confirmed (it is a website), two words are vague ("modern", "quickly"), and seven decisions are missing. Five questions are ready to copy. When the client replies, the answers are merged in and the score climbs to 10 of 10, every field quoting who said it.</p>
+
+  <h3>Three questions a judge will ask</h3>
+  <table>
+    <tr><th style="width:30%">Question</th><th>Answer</th></tr>
+    <tr><td>Can't ChatGPT already do this?</td><td>It can summarise a request, but it also fills gaps with plausible guesses and nothing checks its claims. BriefReady's server rejects any "confirmed" point whose quote is not found word for word in the request, takes missing decisions from a fixed checklist per project type, and marks every line with its source.</td></tr>
+    <tr><td>What if the AI still guesses?</td><td>It cannot get a guess into the brief. Brief fields fill only from Confirmed items, Confirmed requires a verified quote, and everything else reads "To be confirmed" until the client answers.</td></tr>
+    <tr><td>Isn't a list of "missing" items just a tool saying no?</td><td>The list ends in action: ready-to-send questions, then the client's reply merged in until the brief is complete. The demo ends on a finished, fully sourced brief.</td></tr>
+  </table>
+
+  <div class="foot"><span>Team Night Owls · Shlok Sangwan</span><span>1</span></div>
+</section>
+
+<!-- 2. UNDERSTANDING -->
+<section class="page">
+  <div class="label">Understanding of the problem statement</div>
+  <h2>The problem, as we understand it</h2>
   <ul>
     <li><b>Requests arrive as chat messages, not briefs.</b> Freelancers and small teams get one paragraph on WhatsApp or email and are expected to quote, plan and start from it.</li>
     <li><b>The missing parts are predictable.</b> Page count, features, content ownership, deadline and the definition of done are the decisions most often left out.</li>
@@ -82,21 +99,22 @@
     <li><b>Guessing is the real risk.</b> A brief that quietly turns "quickly" into "two weeks" looks complete and is wrong. The product must never present an assumption as a fact.</li>
   </ul>
 
-  <h3>What success looks like</h3>
+  <h3>Every requirement in the problem statement, and how we meet it</h3>
   <table>
-    <tr><th style="width:36%">The brief requires</th><th>BriefReady's answer</th></tr>
-    <tr><td>Show the original wording alongside the review</td><td>The request is shown with every phrase highlighted by its label. Clicking an item highlights its source.</td></tr>
-    <tr><td>Label each point Confirmed, Unclear or Missing, citing the phrase</td><td>Every Confirmed and Unclear item carries an exact quote. The server rejects any quote that is not found word for word in the request.</td></tr>
-    <tr><td>Flag vague terms and unsettled decisions</td><td>A vague-term check plus a checklist of the decisions every project of that type must settle.</td></tr>
-    <tr><td>Brief and checklist from confirmed details only</td><td>Unresolved fields say "To be confirmed". Nothing is filled in by default.</td></tr>
-    <tr><td>Prioritised questions to copy and send</td><td>At most seven questions, ordered by what blocks the work first, copyable in one tap.</td></tr>
-    <tr><td>Editable and copyable</td><td>Every field is editable, and each line shows where it came from: the request or you.</td></tr>
+    <tr><th style="width:36%">The problem statement asks for</th><th>BriefReady</th></tr>
+    <tr><td>One pasted request, original wording shown alongside the review</td><td>The request is shown with every phrase highlighted by its label. Selecting an item highlights its source phrase.</td></tr>
+    <tr><td>Extract deliverables, features, constraints, dates, responsibilities</td><td>Extracted into typed fields, each with its quote.</td></tr>
+    <tr><td>Label Confirmed, Unclear or Missing; cite phrases</td><td>Every Confirmed and Unclear item carries an exact quote, verified by the server.</td></tr>
+    <tr><td>Flag vague terms and unsettled decisions</td><td>A vague-word check, plus a checklist of the decisions every project of that type must settle.</td></tr>
+    <tr><td>Brief and checklist from confirmed details only; "To be confirmed" elsewhere</td><td>Enforced by a rule in code, not by the prompt.</td></tr>
+    <tr><td>Short, prioritised questions to copy</td><td>At most seven, ordered by what blocks the work first, copied in one tap.</td></tr>
+    <tr><td>Editable and copyable; no integrations</td><td>Every field is editable and shows whether it came from the request or the user. Text in, text out. No integrations.</td></tr>
   </table>
 
-  <div class="foot"><span>Team Night Owls · Shlok Sangwan</span><span>1</span></div>
+  <div class="foot"><span>Team Night Owls · BriefReady</span><span>2</span></div>
 </section>
 
-<!-- 2. EVIDENCE -->
+<!-- 3. EVIDENCE -->
 <section class="page">
   <div class="label">Evidence that the problem is real</div>
   <h2>We read twelve real requests. Eleven used vague words, none gave a date.</h2>
@@ -110,7 +128,7 @@
     <tr><td>Who provides the content (text, images)</td><td class="num">2 of 12</td></tr>
     <tr><td>At least one vague quality word ("modern", "clean", "professional", "polished", "user-friendly", "urgently")</td><td class="num">11 of 12</td></tr>
   </table>
-  <p class="small">Our own count from a small, single-day sample, so it shows the pattern, not a statistic. Two of the requests were almost nothing but adjectives: one asked for a "finished website" with a "clear layout" and "smooth user experience", and one Hinglish request said the work was needed "urgently" with no other detail. One logo request included the client's phone number and street address, which shows why the product must protect personal data (see page 5).</p>
+  <p class="small">Our own count from a small, single-day sample, so it shows the pattern, not a statistic. Two of the requests were almost nothing but adjectives: one asked for a "finished website" with a "clear layout" and "smooth user experience", and one Hinglish request said the work was needed "urgently" with no other detail. One logo request included the client's phone number and street address, which shows why the product must protect personal data (page 6).</p>
 
   <h3>Published research</h3>
   <ul>
@@ -122,10 +140,10 @@
   <h3>Interviews (planned)</h3>
   <p>Before the build window we plan to interview freelance developers and designers about the last request that went wrong: what the first message said, what was missing, what they assumed, and what the misunderstanding cost. Findings will be reported in the round 2 submission. We report no interview results here because none have been done yet.</p>
 
-  <div class="foot"><span>Team Night Owls · BriefReady</span><span>2</span></div>
+  <div class="foot"><span>Team Night Owls · BriefReady</span><span>3</span></div>
 </section>
 
-<!-- 3. USERS -->
+<!-- 4. USERS -->
 <section class="page">
   <div class="label">Users, needs and setting</div>
   <h2>Who uses BriefReady, and where</h2>
@@ -149,22 +167,22 @@
     <li><b>Speed:</b> a review in under 15 seconds, readable on a phone.</li>
     <li><b>Trust:</b> every confirmed point visibly traceable to the client's own words.</li>
     <li><b>Tone:</b> questions that sound like a careful professional, not a form, so the client answers instead of feeling interrogated.</li>
-    <li><b>Mixed language:</b> requests often arrive in Hinglish. The first build handles English. Hinglish is one of the three planned improvements (page 6).</li>
+    <li><b>Mixed language:</b> requests often arrive in Hinglish. The first build handles English. Hinglish is one of the three planned improvements (page 7).</li>
   </ul>
 
-  <div class="foot"><span>Team Night Owls · BriefReady</span><span>3</span></div>
+  <div class="foot"><span>Team Night Owls · BriefReady</span><span>4</span></div>
 </section>
 
-<!-- 4. SOLUTION -->
+<!-- 5. SOLUTION -->
 <section class="page">
-  <div class="label">Solution and workflow</div>
+  <div class="label">The proposed solution</div>
   <h2>From one pasted message to a brief you can send</h2>
 
   <div class="flow">
-    <div><b>1 · Paste</b>The user pastes the client's request and picks the project type, or lets BriefReady suggest one.</div>
-    <div><b>2 · Review</b>The request appears with every phrase highlighted: green confirmed, amber unclear. Missing decisions are listed below it.</div>
+    <div><b>1 · Paste</b>The user pastes the client's request. BriefReady suggests the project type.</div>
+    <div><b>2 · Review</b>The request appears highlighted: green confirmed, amber unclear. Missing decisions and the readiness score sit beside it.</div>
     <div><b>3 · Check</b>The user edits any label or item. Each change is marked as added by the user.</div>
-    <div><b>4 · Brief</b>A draft brief and deliverables checklist built only from confirmed points. Everything else reads "To be confirmed".</div>
+    <div><b>4 · Brief</b>A draft brief and deliverables checklist from confirmed points only. The rest reads "To be confirmed".</div>
     <div><b>5 · Ask</b>Up to seven questions, most important first, copied in one tap for WhatsApp or email.</div>
   </div>
 
@@ -172,102 +190,101 @@
   <table>
     <tr><th style="width:18%">Label</th><th style="width:32%">Item</th><th>Evidence</th></tr>
     <tr><td class="ok"><b>Confirmed</b></td><td>The deliverable is a website</td><td>Quote: "Build a … website"</td></tr>
-    <tr><td><b>Unclear</b></td><td>Visual style</td><td>Quote: "modern". Does not say which design or what it should look like</td></tr>
+    <tr><td><b>Unclear</b></td><td>Visual style</td><td>Quote: "modern". No design reference or example given</td></tr>
     <tr><td><b>Unclear</b></td><td>Timeline</td><td>Quote: "quickly". No date given</td></tr>
-    <tr><td class="alert"><b>Missing</b></td><td>Pages, features, who supplies content, budget, hosting and domain, definition of done</td><td>Required for a website project and not mentioned anywhere in the request</td></tr>
+    <tr><td class="alert"><b>Missing</b></td><td>Pages, features, content supplier, budget, hosting and domain, definition of done, revisions</td><td>On the website checklist and not mentioned anywhere in the request</td></tr>
   </table>
-  <p>The first questions it would suggest: <i>"What date do you need the site live by?"</i>, <i>"Which pages should it have?"</i>, <i>"Will you provide the text and images, or should we?"</i></p>
+  <p>First questions it would suggest: <i>"What date do you need the site live by?"</i>, <i>"Which pages should it have?"</i>, <i>"Will you provide the text and images, or should we?"</i></p>
 
-  <h3>Value proposition</h3>
-  <p>A freelancer gets a professional reply in under a minute, and the client sees exactly which decisions are theirs to make. Scope is settled before the price, with the client's own words as the record.</p>
+  <h3>The demo, and the moment it builds to</h3>
+  <p><b>Golden path for the final demo, under 90 seconds:</b> paste the request (10 s), see it highlighted with readiness 1 of 10 (10 s), open a confirmed item to show its source quote (10 s), copy the five questions (10 s), paste the client's reply (15 s).</p>
+  <p><b>The 10-second wow:</b> the reply goes in and the fields turn green one by one, each quoting the client's reply, until the score reads <span class="ok"><b>10 of 10</b></span> and the brief is ready to send. Reply merge is improvement 1 (page 7). The round 2 demo ends at the copied questions. The demo uses a tested sample request and reply, so it always ends in success.</p>
 
   <h3>Why this approach is original</h3>
   <ul>
-    <li><b>The "no invention" check is enforced in code, not left to the model.</b> The AI proposes labels and quotes. Our server then checks that each quote is found word for word in the request. If it is not, the item cannot be Confirmed.</li>
-    <li><b>Missing items come from a checklist, not a guess.</b> Each project type (website, app, logo and brand, content) has a list of decisions that must be settled. Anything on the list that the request does not mention is Missing, so the result is explainable and repeatable.</li>
-    <li><b>Every line shows where it came from:</b> the request, or the user. A brief that mixes facts with the freelancer's own additions says so.</li>
-  </ul>
-
-  <div class="foot"><span>Team Night Owls · BriefReady</span><span>4</span></div>
-</section>
-
-<!-- 5. FEATURES, TECH, RESPONSIBLE DESIGN -->
-<section class="page">
-  <div class="label">Features, technology and responsible design</div>
-  <h2>How it is built</h2>
-
-  <table>
-    <tr><th style="width:26%">Part</th><th>Choice</th></tr>
-    <tr><td>App</td><td>Next.js web app, mobile-first, deployed on Vercel. One page: request on the left (top on phones), review and brief on the right.</td></tr>
-    <tr><td>AI model</td><td>Claude (Anthropic API), returning structured JSON for labels, quotes, vague terms, missing decisions and questions.</td></tr>
-    <tr><td>Our own checks</td><td>Quote check (exact text match against the request), the decision checklist per project type, a vague-word list, and a rule that brief fields fill only from Confirmed items.</td></tr>
-    <tr><td>Data</td><td>No database. The request is processed in memory and not stored. Drafts stay in the user's own browser.</td></tr>
-    <tr><td>Integrations and data sources</td><td>None, as the problem statement asks. Input is pasted text. Output is copied text.</td></tr>
-    <tr><td>Testing</td><td>A test set of real public requests (including the twelve on page 2) with expected labels, plus unit tests for the quote check and the brief builder.</td></tr>
-  </table>
-
-  <h3>Privacy</h3>
-  <ul>
-    <li>Requests are not stored on our server or used for anything except the review the user asked for.</li>
-    <li>Phone numbers, email addresses and street addresses are masked before the text goes to the AI model, and restored in the user's view.</li>
-    <li>The app tells users not to paste passwords, payment details or ID numbers.</li>
-  </ul>
-
-  <h3>Security</h3>
-  <ul>
-    <li>The API key lives only in a server environment variable, never in the browser or the repository.</li>
-    <li>Requests are limited in size and rate-limited per visitor, so the AI endpoint cannot be abused.</li>
-    <li>Strict content security policy, security headers, and generic error messages with details kept in server logs.</li>
-  </ul>
-
-  <h3>Human oversight</h3>
-  <ul>
-    <li>Every label can be changed by the user. Nothing is sent to the client by BriefReady: the user copies what they choose.</li>
-    <li>The brief states its own status: "Draft. Fields marked To be confirmed need the client's answer."</li>
-    <li>If the AI is unavailable, the app says so plainly and still shows the vague-word and checklist results, which do not depend on the model.</li>
+    <li><b>The "no invention" rule is enforced in code.</b> The AI proposes labels and quotes. The server checks each quote word for word against the request, and a failed check can never become Confirmed.</li>
+    <li><b>Missing items come from a checklist, not a guess.</b> Each project type has a list of decisions that must be settled, so results are explainable and repeatable.</li>
+    <li><b>Every line shows its source:</b> the request, the client's reply, or the user.</li>
   </ul>
 
   <div class="foot"><span>Team Night Owls · BriefReady</span><span>5</span></div>
 </section>
 
-<!-- 6. PLAN, ROLES, IMPACT -->
+<!-- 6. TECH + RESPONSIBLE DESIGN -->
 <section class="page">
-  <div class="label">Development plan, roles and impact</div>
+  <div class="label">Technical plan and responsible design</div>
+  <h2>How it is built</h2>
+
+  <table>
+    <tr><th style="width:26%">Part</th><th>Choice</th></tr>
+    <tr><td>App</td><td>Next.js web app, mobile-first, deployed on Vercel. One page: request on the left (top on phones), review and brief on the right.</td></tr>
+    <tr><td>AI model</td><td>Claude (Anthropic API) returning structured JSON for labels, quotes, vague terms and questions. A fast model by default, to keep a review under 15 seconds.</td></tr>
+    <tr><td>Our own checks</td><td>Quote check (exact text match), the decision checklist per project type, a vague-word list, the readiness score, and a rule that brief fields fill only from Confirmed items.</td></tr>
+    <tr><td>Data</td><td>No database. The request is processed in memory and not stored. Drafts stay in the user's own browser.</td></tr>
+    <tr><td>Integrations, data sources</td><td>None, as the problem statement asks. Input is pasted text. Output is copied text.</td></tr>
+    <tr><td>Testing</td><td>A test set of real public requests (including the twelve on page 3) with expected labels, plus unit tests for the quote check and the brief builder.</td></tr>
+  </table>
+
+  <h3>Reliability</h3>
+  <ul>
+    <li>If the AI is slow or unavailable, the app says so plainly and still shows the vague-word and checklist results, which run without the model.</li>
+    <li>The deployed app is checked before every submission, and a recorded walkthrough of the golden path is linked in the README as a backup.</li>
+  </ul>
+
+  <h3>Privacy and security</h3>
+  <ul>
+    <li>Requests are not stored or used for anything except the review the user asked for.</li>
+    <li>Phone numbers, email addresses and street addresses are masked before the text goes to the AI model.</li>
+    <li>The API key lives only in a server environment variable. Request size limits, rate limiting, a strict content security policy and generic error messages.</li>
+  </ul>
+
+  <h3>Human oversight</h3>
+  <ul>
+    <li>Every label can be changed by the user, and BriefReady never sends anything to the client: the user copies what they choose.</li>
+    <li>The brief states its own status: "Draft. Fields marked To be confirmed need the client's answer."</li>
+  </ul>
+
+  <div class="foot"><span>Team Night Owls · BriefReady</span><span>6</span></div>
+</section>
+
+<!-- 7. PLAN -->
+<section class="page">
+  <div class="label">Feasibility, development plan, roles and impact</div>
   <h2>What will work, and when</h2>
 
   <h3>Round 2 build window (19 to 22 December): the core workflow</h3>
   <table>
     <tr><th style="width:22%">When</th><th>Working by then</th></tr>
     <tr><td>19 Dec</td><td>Repository and deployment set up. Paste a request, get labelled items back, quote check enforced.</td></tr>
-    <tr><td>20 Dec</td><td>Highlighted original request, Missing items from the website checklist, vague-word flags.</td></tr>
-    <tr><td>21 Dec</td><td>Editable brief and deliverables checklist, prioritised questions, copy buttons. Test set run and results recorded.</td></tr>
+    <tr><td>20 Dec</td><td>Highlighted request, Missing items from the website checklist, vague-word flags, readiness score.</td></tr>
+    <tr><td>21 Dec</td><td>Editable brief and checklist, prioritised questions, copy buttons. Test set run and results recorded.</td></tr>
     <tr><td>22 Dec, by 10 AM</td><td>Deployed link, README with architecture and disclosures, submission.</td></tr>
   </table>
   <p class="small">All product code is written inside the official build window. Planning, research and interviews happen before it, as the rules allow.</p>
 
   <h3>The three improvements we commit to</h3>
   <ol>
-    <li><b>Client reply merge.</b> Paste the client's answer and the matching To be confirmed fields move to Confirmed, quoting the reply.</li>
+    <li><b>Client reply merge.</b> Paste the client's answer and the matching To be confirmed fields move to Confirmed, quoting the reply. This completes the demo's wow moment.</li>
     <li><b>Hinglish requests and questions.</b> Review requests written in Hinglish and draft the questions in the client's own language.</li>
-    <li><b>More project types.</b> Add decision checklists for mobile apps, and for logo and brand work, beyond websites.</li>
+    <li><b>More project types.</b> Decision checklists for mobile apps, and for logo and brand work, beyond websites.</li>
   </ol>
 
   <h3>Role allocation</h3>
-  <p>Team Night Owls currently has one member, <b>Shlok Sangwan</b>, who covers product design, development, AI prompting and checks, testing and the submission. If teammates join before round 2, roles will be split as testing and research, and front-end.</p>
+  <p>Team Night Owls currently has one member, <b>Shlok Sangwan</b>, covering product design, development, AI prompting and checks, testing and the submission. If teammates join before round 2, roles will be split as testing and research, and front-end.</p>
 
-  <h3>Scope and feasibility</h3>
+  <h3>Scope</h3>
   <ul>
-    <li><b>In:</b> one pasted request, the review, the brief, the checklist, the questions, editing and copying.</li>
-    <li><b>Out:</b> integrations, accounts, saved history on a server, and automatic sending to clients.</li>
+    <li><b>In:</b> one pasted request, the review, readiness score, brief, checklist, questions, editing and copying.</li>
+    <li><b>Out:</b> integrations, accounts, saved history on a server, and sending anything to clients automatically.</li>
   </ul>
 
-  <h3>Expected impact</h3>
-  <p>Fewer projects start on guesses. A freelancer who asks the right five questions before quoting avoids unpaid rework and disputes, and the client gets a clearer idea of what they are buying. We will measure it with the test set (labels correct, quotes verified, no invented facts) and, where users agree, by asking whether the questions were sent and answered.</p>
+  <h3>Expected impact, and how we will measure it</h3>
+  <p>Fewer projects start on guesses: the freelancer asks the right questions before quoting, and the client sees exactly which decisions are theirs. We will measure it on the test set (correct labels, verified quotes, zero invented facts) and, where users agree, by whether the questions were sent and answered.</p>
 
-  <div class="foot"><span>Team Night Owls · BriefReady</span><span>6</span></div>
+  <div class="foot"><span>Team Night Owls · BriefReady</span><span>7</span></div>
 </section>
 
-<!-- 7. SOURCES + DISCLOSURES -->
+<!-- 8. SOURCES -->
 <section class="page">
   <div class="label">Sources and disclosures</div>
   <h2>Where the facts come from</h2>
@@ -283,10 +300,11 @@
     <li><b>AI assistance:</b> AI tools were used for research and for drafting this plan. AI coding tools will be used during the build and will be listed in the round 2 README.</li>
     <li><b>AI model in the product:</b> Claude, through the Anthropic API.</li>
     <li><b>Reused code:</b> none yet. Open-source libraries used in the build will be listed with their licences.</li>
+    <li><b>Example user:</b> the freelancer on page 1 is an illustrative scenario, not a real person or testimonial.</li>
     <li><b>Team:</b> one member, Shlok Sangwan, responsible for all work in this plan.</li>
   </ul>
 
-  <div class="foot"><span>Team Night Owls · BriefReady</span><span>7</span></div>
+  <div class="foot"><span>Team Night Owls · BriefReady</span><span>8</span></div>
 </section>
 
 </body>
